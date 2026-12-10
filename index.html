@@ -220,11 +220,15 @@
           </button>
         </div>
 
-        <div class="rounded-2xl bg-cardbg gamer-border p-6 flex flex-col justify-between">
+        <div class="rounded-2xl bg-cardbg gamer-border p-6 flex flex-col justify-between relative">
           <div>
-            <span class="text-xs font-semibold uppercase tracking-wider text-neonpurple">Plano VIP</span>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-semibold uppercase tracking-wider text-neonpurple">Plano VIP • Promoção</span>
+              <span class="px-2 py-0.5 rounded-full bg-amber-400/15 border border-amber-400/30 text-amber-300 text-[10px] font-extrabold uppercase">PROMOÇÃO</span>
+            </div>
             <h3 class="font-gamer font-bold text-2xl mt-1">Sensi VIP Xitada</h3>
-            <div class="mt-4 flex items-baseline gap-1">
+            <div class="mt-4 flex items-baseline gap-2">
+              <span class="text-sm line-through text-zinc-500">R$ 17,00</span>
               <span class="text-3xl font-extrabold text-white">R$ 15,00</span>
               <span class="text-xs text-zinc-400">Pix único</span>
             </div>
@@ -239,7 +243,7 @@
             onclick="abrirModalPix(15, 'Sensi VIP Xitada')"
             class="mt-6 w-full py-3 rounded-xl bg-gradient-to-r from-neonpurple to-neonred font-semibold text-sm text-white hover:opacity-95 transition neon-glow-purple"
           >
-            Gerar Pix de R$ 15,00
+            Gerar Pix Promocional de R$ 15,00
           </button>
         </div>
       </div>
