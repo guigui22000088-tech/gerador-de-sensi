@@ -119,11 +119,12 @@
           href="https://www.instagram.com/sensivip_oficial/"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Instagram @sensivip_oficial"
-          class="px-3 py-2 rounded-lg bg-white/10 hover:bg-white/15 border border-white/10 text-white text-sm font-semibold flex items-center gap-1.5 transition"
+          aria-label="Siga-nos nas redes sociais - Instagram @sensivip_oficial"
+          class="px-3 py-2 rounded-lg bg-white/10 hover:bg-white/15 border border-white/10 text-white text-xs sm:text-sm font-semibold flex items-center gap-1.5 transition"
         >
           <i class="fa-brands fa-instagram text-pink-400"></i>
-          <span class="hidden sm:inline">Instagram</span>
+          <span class="hidden lg:inline">Siga-nos nas redes sociais</span>
+          <span class="hidden sm:inline lg:hidden">Instagram</span>
         </a>
         <a href="#planos" class="px-4 py-2 rounded-lg bg-gradient-to-r from-neonred to-neonorange text-white text-sm font-semibold hover:opacity-95 transition neon-glow-red">
           Pegar Sensi
@@ -402,7 +403,7 @@
       class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/15 border border-white/10 text-white font-semibold transition"
     >
       <i class="fa-brands fa-instagram text-pink-400"></i>
-      <span>@sensivip_oficial</span>
+      <span>Siga-nos nas redes sociais • @sensivip_oficial</span>
     </a>
   </footer>
 
@@ -666,7 +667,7 @@
       document.getElementById('modeloLiberado').textContent = modelo;
 
       const cardDpi = `
-        <div class="rounded-xl bg-darkbg border border-neonorange/40 p-3 flex items-center justify-between">
+        <div class="col-span-2 rounded-xl bg-darkbg border border-neonorange/40 p-3 flex items-center justify-between">
           <span class="text-xs font-semibold text-zinc-200">DPI Recomendada</span>
           <span class="font-gamer font-bold text-xl text-neonorange">${resultado.dpi}</span>
         </div>
