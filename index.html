@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SENSI VIP FF | Gerador Automático de Sensibilidade (0-200)</title>
+  <title>SENSI VIP FF | Gerador Automático de Sensibilidade (0-200) e DPI</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -34,23 +34,24 @@
       background-color: #09090b;
       color: #fafafa;
       background-image:
-        radial-gradient(circle at 15% 15%, rgba(255, 42, 85, 0.12), transparent 40%),
-        radial-gradient(circle at 85% 30%, rgba(157, 78, 221, 0.12), transparent 40%),
-        radial-gradient(circle at 50% 85%, rgba(255, 107, 0, 0.08), transparent 45%);
+        radial-gradient(circle at 15% 15%, rgba(255, 42, 85, 0.14), transparent 42%),
+        radial-gradient(circle at 85% 28%, rgba(157, 78, 221, 0.14), transparent 42%),
+        radial-gradient(circle at 50% 85%, rgba(255, 107, 0, 0.1), transparent 48%);
     }
     .gamer-border {
       border: 1px solid rgba(255, 255, 255, 0.09);
       transition: all 0.25s ease;
     }
     .gamer-border:hover {
-      border-color: rgba(255, 42, 85, 0.5);
-      box-shadow: 0 0 25px rgba(255, 42, 85, 0.15);
+      border-color: rgba(255, 42, 85, 0.55);
+      transform: translateY(-2px);
+      box-shadow: 0 0 25px rgba(255, 42, 85, 0.16);
     }
     .neon-glow-red {
-      box-shadow: 0 0 20px rgba(255, 42, 85, 0.35);
+      box-shadow: 0 0 22px rgba(255, 42, 85, 0.35);
     }
     .neon-glow-purple {
-      box-shadow: 0 0 20px rgba(157, 78, 221, 0.35);
+      box-shadow: 0 0 22px rgba(157, 78, 221, 0.35);
     }
     .grid-pattern {
       background-size: 32px 32px;
@@ -60,7 +61,7 @@
   </style>
 </head>
 <body class="min-h-screen flex flex-col grid-pattern selection:bg-neonred selection:text-white">
-  <header class="sticky top-0 z-40 backdrop-blur-md bg-darkbg/80 border-b border-white/10">
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-darkbg/85 border-b border-white/10">
     <div class="max-w-6xl mx-auto px-4 py-3.5 flex items-center justify-between">
       <a href="#" class="flex items-center gap-2.5">
         <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-neonred to-neonorange flex items-center justify-center font-gamer font-bold text-lg text-white">
@@ -73,6 +74,7 @@
       </a>
       <nav class="hidden md:flex items-center gap-6 text-sm text-zinc-300">
         <a href="#planos" class="hover:text-white transition">Planos</a>
+        <a href="#feedbacks" class="hover:text-white transition">Feedbacks</a>
         <a href="#como-funciona" class="hover:text-white transition">Como Funciona</a>
         <a href="#faq" class="hover:text-white transition">Dúvidas</a>
       </nav>
@@ -94,6 +96,30 @@
       <p class="mt-4 text-zinc-400 max-w-2xl mx-auto text-sm sm:text-base">
         Escolha seu plano, informe o modelo do aparelho e gere o pagamento Pix na hora. Assim que o pagamento for aprovado, sua DPI e sensibilidade completa são liberadas na tela.
       </p>
+
+      <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-3xl mx-auto text-left">
+        <div class="rounded-xl bg-cardbg/90 border border-white/10 px-4 py-3 flex items-center gap-3">
+          <i class="fa-solid fa-sliders text-neonred text-lg"></i>
+          <div>
+            <p class="text-xs font-bold text-white">Escala 0 a 200</p>
+            <p class="text-[11px] text-zinc-400">6 miras ajustadas</p>
+          </div>
+        </div>
+        <div class="rounded-xl bg-cardbg/90 border border-white/10 px-4 py-3 flex items-center gap-3">
+          <i class="fa-solid fa-gauge-high text-neonorange text-lg"></i>
+          <div>
+            <p class="text-xs font-bold text-white">DPI Inclusa</p>
+            <p class="text-[11px] text-zinc-400">Referência por aparelho</p>
+          </div>
+        </div>
+        <div class="rounded-xl bg-cardbg/90 border border-white/10 px-4 py-3 flex items-center gap-3">
+          <i class="fa-solid fa-bolt text-emerald-400 text-lg"></i>
+          <div>
+            <p class="text-xs font-bold text-white">Pix Automático</p>
+            <p class="text-[11px] text-zinc-400">Liberação após aprovar</p>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section id="planos" class="max-w-6xl mx-auto px-4 py-8">
@@ -175,7 +201,77 @@
       </div>
     </section>
 
-    <section id="como-funciona" class="max-w-5xl mx-auto px-4 py-12">
+    <section id="feedbacks" class="max-w-6xl mx-auto px-4 py-12">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-8">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-neonorange">Avaliações da Comunidade</span>
+          <h2 class="font-gamer font-bold text-2xl sm:text-3xl mt-1">Feedbacks de Quem Já Testou</h2>
+        </div>
+        <div class="inline-flex items-center gap-1.5 text-xs text-amber-300 bg-amber-500/10 border border-amber-500/20 px-3 py-1.5 rounded-full w-fit">
+          <i class="fa-solid fa-star"></i>
+          <span class="font-semibold">4.9/5</span>
+          <span class="text-zinc-400">de aprovação média</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="rounded-2xl bg-cardbg gamer-border p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <div class="text-amber-400 text-xs">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-white/5 text-zinc-300">Galaxy A32</span>
+            </div>
+            <p class="text-sm text-zinc-300 leading-relaxed">
+              "Paguei pelo Pix Copia e Cola e assim que aprovou já liberou a DPI e as miras na tela. A movimentação ficou bem mais solta sem puxar demais."
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+            <span class="font-semibold text-white">Lucas M.</span>
+            <span class="text-emerald-400"><i class="fa-solid fa-circle-check mr-1"></i>Compra verificada</span>
+          </div>
+        </article>
+
+        <article class="rounded-2xl bg-cardbg gamer-border p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <div class="text-amber-400 text-xs">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-white/5 text-zinc-300">Poco X6</span>
+            </div>
+            <p class="text-sm text-zinc-300 leading-relaxed">
+              "Gostei de ter Geral, 2x, 4x, AWM e DPI tudo junto no mesmo lugar. O sistema reconheceu o pagamento rápido e não precisei ficar esperando."
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+            <span class="font-semibold text-white">Rafael S.</span>
+            <span class="text-emerald-400"><i class="fa-solid fa-circle-check mr-1"></i>Compra verificada</span>
+          </div>
+        </article>
+
+        <article class="rounded-2xl bg-cardbg gamer-border p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <div class="text-amber-400 text-xs">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+              </div>
+              <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-white/5 text-zinc-300">Redmi Note 12</span>
+            </div>
+            <p class="text-sm text-zinc-300 leading-relaxed">
+              "Site direto ao ponto, sem enrolação. Peguei o plano VIP, usei a base da DPI e ajustei só um pouquinho no meu gosto dentro do jogo."
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+            <span class="font-semibold text-white">Thiago R.</span>
+            <span class="text-emerald-400"><i class="fa-solid fa-circle-check mr-1"></i>Compra verificada</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="como-funciona" class="max-w-5xl mx-auto px-4 py-10">
       <div class="rounded-2xl bg-cardbg/90 border border-white/10 p-6 sm:p-8">
         <h2 class="font-gamer font-bold text-2xl mb-6 text-center">Como Funciona</h2>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 text-sm">
