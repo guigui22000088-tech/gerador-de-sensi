@@ -98,7 +98,7 @@
 </head>
 <body class="min-h-screen flex flex-col grid-pattern selection:bg-neonred selection:text-white">
   <header class="sticky top-0 z-40 backdrop-blur-md bg-darkbg/85 border-b border-white/10">
-    <div class="max-w-6xl mx-auto px-4 py-3.5 flex items-center justify-between">
+    <div class="max-w-6xl mx-auto px-4 py-3.5 flex items-center justify-between gap-2">
       <a href="#" class="flex items-center gap-2.5">
         <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-neonred to-neonorange flex items-center justify-center font-gamer font-bold text-lg text-white">
           <i class="fa-solid fa-crosshairs"></i>
@@ -114,9 +114,21 @@
         <a href="#como-funciona" class="hover:text-white transition">Como Funciona</a>
         <a href="#faq" class="hover:text-white transition">Dúvidas</a>
       </nav>
-      <a href="#planos" class="px-4 py-2 rounded-lg bg-gradient-to-r from-neonred to-neonorange text-white text-sm font-semibold hover:opacity-95 transition neon-glow-red">
-        Pegar Sensi
-      </a>
+      <div class="flex items-center gap-2">
+        <a
+          href="https://www.instagram.com/sensivip_oficial/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram @sensivip_oficial"
+          class="px-3 py-2 rounded-lg bg-white/10 hover:bg-white/15 border border-white/10 text-white text-sm font-semibold flex items-center gap-1.5 transition"
+        >
+          <i class="fa-brands fa-instagram text-pink-400"></i>
+          <span class="hidden sm:inline">Instagram</span>
+        </a>
+        <a href="#planos" class="px-4 py-2 rounded-lg bg-gradient-to-r from-neonred to-neonorange text-white text-sm font-semibold hover:opacity-95 transition neon-glow-red">
+          Pegar Sensi
+        </a>
+      </div>
     </div>
   </header>
 
@@ -381,8 +393,17 @@
     </section>
   </main>
 
-  <footer class="border-t border-white/10 py-6 text-center text-xs text-zinc-500">
-    SENSI VIP FF • Sensi xitada dando só morango + DPI e botão de atirar pro teu aparelho
+  <footer class="border-t border-white/10 py-6 px-4 text-center text-xs text-zinc-500 flex flex-col sm:flex-row items-center justify-center gap-3">
+    <span>SENSI VIP FF • Sensi xitada dando só morango + DPI e botão de atirar pro teu aparelho</span>
+    <a
+      href="https://www.instagram.com/sensivip_oficial/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/15 border border-white/10 text-white font-semibold transition"
+    >
+      <i class="fa-brands fa-instagram text-pink-400"></i>
+      <span>@sensivip_oficial</span>
+    </a>
   </footer>
 
   <!-- MODAL DE PAGAMENTO PIX E ENTREGA -->
