@@ -174,7 +174,7 @@
             <span class="text-xs font-semibold uppercase tracking-wider text-zinc-400">Plano Básico</span>
             <h3 class="font-gamer font-bold text-2xl mt-1">Sensi Xitada Padrão</h3>
             <div class="mt-4 flex items-baseline gap-1">
-              <span class="text-3xl font-extrabold text-white">R$ 7,00</span>
+              <span class="text-3xl font-extrabold text-white">R$ 6,99</span>
               <span class="text-xs text-zinc-400">Pix único</span>
             </div>
             <ul class="mt-5 space-y-2.5 text-sm text-zinc-300">
@@ -185,10 +185,10 @@
           </div>
           <button
             type="button"
-            onclick="abrirModalPix(7, 'Sensi Xitada Padrão')"
+            onclick="abrirModalPix(6.99, 'Sensi Xitada Padrão')"
             class="mt-6 w-full py-3 rounded-xl bg-white/10 hover:bg-white/15 border border-white/10 font-semibold text-sm transition"
           >
-            Gerar Pix de R$ 7,00
+            Gerar Pix de R$ 6,99
           </button>
         </div>
 
@@ -202,7 +202,7 @@
             <h3 class="font-gamer font-bold text-2xl mt-1">Sensi Só Morango</h3>
             <div class="mt-4 flex items-baseline gap-2">
               <span class="text-sm line-through text-zinc-500">R$ 15,00</span>
-              <span class="text-3xl font-extrabold text-white">R$ 12,00</span>
+              <span class="text-3xl font-extrabold text-white">R$ 11,99</span>
               <span class="text-xs text-zinc-400">Pix único</span>
             </div>
             <ul class="mt-5 space-y-2.5 text-sm text-zinc-300">
@@ -213,10 +213,10 @@
           </div>
           <button
             type="button"
-            onclick="abrirModalPix(12, 'Sensi Só Morango')"
+            onclick="abrirModalPix(11.99, 'Sensi Só Morango')"
             class="mt-6 w-full py-3 rounded-xl bg-gradient-to-r from-neonred to-neonorange font-semibold text-sm text-white hover:opacity-95 transition"
           >
-            Gerar Pix Promocional de R$ 12,00
+            Gerar Pix Promocional de R$ 11,99
           </button>
         </div>
 
@@ -229,7 +229,7 @@
             <h3 class="font-gamer font-bold text-2xl mt-1">Sensi VIP Xitada</h3>
             <div class="mt-4 flex items-baseline gap-2">
               <span class="text-sm line-through text-zinc-500">R$ 17,00</span>
-              <span class="text-3xl font-extrabold text-white">R$ 15,00</span>
+              <span class="text-3xl font-extrabold text-white">R$ 14,99</span>
               <span class="text-xs text-zinc-400">Pix único</span>
             </div>
             <ul class="mt-5 space-y-2.5 text-sm text-zinc-300">
@@ -240,10 +240,10 @@
           </div>
           <button
             type="button"
-            onclick="abrirModalPix(15, 'Sensi VIP Xitada')"
+            onclick="abrirModalPix(14.99, 'Sensi VIP Xitada')"
             class="mt-6 w-full py-3 rounded-xl bg-gradient-to-r from-neonpurple to-neonred font-semibold text-sm text-white hover:opacity-95 transition neon-glow-purple"
           >
-            Gerar Pix Promocional de R$ 15,00
+            Gerar Pix Promocional de R$ 14,99
           </button>
         </div>
       </div>
@@ -490,7 +490,7 @@
   </div>
 
   <script>
-    let planoAtual = { valor: 7, nome: 'Sensi Xitada Padrão' };
+    let planoAtual = { valor: 6.99, nome: 'Sensi Xitada Padrão' };
     let pollingInterval = null;
 
     function formatarMoeda(valor) {
@@ -620,10 +620,10 @@
         hash = (hash * 31 + baseStr.charCodeAt(i)) % 100000;
       }
 
-      const boost = valorPlano >= 15 ? 14 : valorPlano >= 12 ? 8 : 0;
+      const boost = valorPlano >= 14.99 ? 14 : valorPlano >= 11.99 ? 8 : 0;
       const clamp200 = (n) => Math.max(0, Math.min(200, Math.round(n)));
       const dpi = Math.max(360, Math.min(800, 440 + (hash % 240) + boost * 4));
-      const botaoAtirar = Math.max(38, Math.min(68, 42 + ((hash >> 3) % 22) + (valorPlano >= 15 ? 3 : valorPlano >= 12 ? 1 : 0)));
+      const botaoAtirar = Math.max(38, Math.min(68, 42 + ((hash >> 3) % 22) + (valorPlano >= 14.99 ? 3 : valorPlano >= 11.99 ? 1 : 0)));
 
       return {
         dpi,
