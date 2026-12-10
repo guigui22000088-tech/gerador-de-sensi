@@ -58,6 +58,42 @@
       background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
         linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
     }
+
+    @keyframes sensiHeroAnim {
+      0%, 100% {
+        transform: translateY(0px) scale(1);
+        filter: drop-shadow(0 0 12px rgba(255, 42, 85, 0.35));
+      }
+      50% {
+        transform: translateY(-5px) scale(1.02);
+        filter: drop-shadow(0 0 22px rgba(255, 107, 0, 0.55));
+      }
+    }
+
+    @keyframes morangoPulse {
+      0%, 100% {
+        transform: scale(1) rotate(0deg);
+      }
+      50% {
+        transform: scale(1.18) rotate(-6deg);
+      }
+    }
+
+    .anim-sensi-hero {
+      animation: sensiHeroAnim 2.4s ease-in-out infinite;
+    }
+
+    .anim-morango {
+      display: inline-block;
+      animation: morangoPulse 1.6s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .anim-sensi-hero,
+      .anim-morango {
+        animation: none;
+      }
+    }
   </style>
 </head>
 <body class="min-h-screen flex flex-col grid-pattern selection:bg-neonred selection:text-white">
@@ -90,8 +126,12 @@
         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
         Liberou no Pix, apareceu na tela
       </div>
-      <h1 class="font-gamer font-bold text-4xl sm:text-6xl tracking-tight leading-tight max-w-4xl mx-auto">
-        Sensi Xitada Dando <span class="bg-gradient-to-r from-neonred via-neonorange to-neonpurple bg-clip-text text-transparent">Só Morango</span> e DPI Pesada Pro Seu Celular
+      <h1 class="font-gamer font-bold text-3xl sm:text-5xl md:text-6xl tracking-tight leading-tight max-w-4xl mx-auto anim-sensi-hero">
+        <span class="anim-morango">🍓</span><span class="anim-morango">🍓</span>
+        <span class="bg-gradient-to-r from-neonred via-neonorange to-neonpurple bg-clip-text text-transparent">
+          Sensi xitada dando só morango e DPI pra deixar sua mira mais absurda
+        </span>
+        <span class="anim-morango">🍓</span><span class="anim-morango">🍓</span>
       </h1>
       <p class="mt-4 text-zinc-400 max-w-2xl mx-auto text-sm sm:text-base">
         Pega o plano, joga o modelo do teu aparelho e paga no Pix. Aprovou, já cai a DPI e a sensi xitada pra grudar capa sem pinar.
