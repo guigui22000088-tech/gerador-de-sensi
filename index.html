@@ -174,7 +174,7 @@
             <span class="text-xs font-semibold uppercase tracking-wider text-zinc-400">Plano Básico</span>
             <h3 class="font-gamer font-bold text-2xl mt-1">Sensi Xitada Padrão</h3>
             <div class="mt-4 flex items-baseline gap-1">
-              <span class="text-3xl font-extrabold text-white">R$ 10,00</span>
+              <span class="text-3xl font-extrabold text-white">R$ 7,00</span>
               <span class="text-xs text-zinc-400">Pix único</span>
             </div>
             <ul class="mt-5 space-y-2.5 text-sm text-zinc-300">
@@ -185,20 +185,24 @@
           </div>
           <button
             type="button"
-            onclick="abrirModalPix(10, 'Sensi Xitada Padrão')"
+            onclick="abrirModalPix(7, 'Sensi Xitada Padrão')"
             class="mt-6 w-full py-3 rounded-xl bg-white/10 hover:bg-white/15 border border-white/10 font-semibold text-sm transition"
           >
-            Gerar Pix de R$ 10,00
+            Gerar Pix de R$ 7,00
           </button>
         </div>
 
         <div class="rounded-2xl bg-cardbg border-2 border-neonred p-6 flex flex-col justify-between relative neon-glow-red">
-          <span class="absolute -top-3 right-5 px-3 py-0.5 rounded-full bg-neonred text-white text-xs font-bold">MAIS PEDIDA</span>
+          <div class="absolute -top-3 right-5 flex items-center gap-1.5">
+            <span class="px-2.5 py-0.5 rounded-full bg-amber-400 text-zinc-950 text-[11px] font-extrabold uppercase">PROMOÇÃO</span>
+            <span class="px-3 py-0.5 rounded-full bg-neonred text-white text-xs font-bold">MAIS PEDIDA</span>
+          </div>
           <div>
-            <span class="text-xs font-semibold uppercase tracking-wider text-neonred">Plano Pro</span>
+            <span class="text-xs font-semibold uppercase tracking-wider text-neonred">Plano Pro • Promoção</span>
             <h3 class="font-gamer font-bold text-2xl mt-1">Sensi Só Morango</h3>
-            <div class="mt-4 flex items-baseline gap-1">
-              <span class="text-3xl font-extrabold text-white">R$ 15,00</span>
+            <div class="mt-4 flex items-baseline gap-2">
+              <span class="text-sm line-through text-zinc-500">R$ 15,00</span>
+              <span class="text-3xl font-extrabold text-white">R$ 12,00</span>
               <span class="text-xs text-zinc-400">Pix único</span>
             </div>
             <ul class="mt-5 space-y-2.5 text-sm text-zinc-300">
@@ -209,10 +213,10 @@
           </div>
           <button
             type="button"
-            onclick="abrirModalPix(15, 'Sensi Só Morango')"
+            onclick="abrirModalPix(12, 'Sensi Só Morango')"
             class="mt-6 w-full py-3 rounded-xl bg-gradient-to-r from-neonred to-neonorange font-semibold text-sm text-white hover:opacity-95 transition"
           >
-            Gerar Pix de R$ 15,00
+            Gerar Pix Promocional de R$ 12,00
           </button>
         </div>
 
@@ -221,7 +225,7 @@
             <span class="text-xs font-semibold uppercase tracking-wider text-neonpurple">Plano VIP</span>
             <h3 class="font-gamer font-bold text-2xl mt-1">Sensi VIP Xitada</h3>
             <div class="mt-4 flex items-baseline gap-1">
-              <span class="text-3xl font-extrabold text-white">R$ 16,50</span>
+              <span class="text-3xl font-extrabold text-white">R$ 15,00</span>
               <span class="text-xs text-zinc-400">Pix único</span>
             </div>
             <ul class="mt-5 space-y-2.5 text-sm text-zinc-300">
@@ -232,10 +236,10 @@
           </div>
           <button
             type="button"
-            onclick="abrirModalPix(16.5, 'Sensi VIP Xitada')"
+            onclick="abrirModalPix(15, 'Sensi VIP Xitada')"
             class="mt-6 w-full py-3 rounded-xl bg-gradient-to-r from-neonpurple to-neonred font-semibold text-sm text-white hover:opacity-95 transition neon-glow-purple"
           >
-            Gerar Pix de R$ 16,50
+            Gerar Pix de R$ 15,00
           </button>
         </div>
       </div>
@@ -482,7 +486,7 @@
   </div>
 
   <script>
-    let planoAtual = { valor: 10, nome: 'Sensi Xitada Padrão' };
+    let planoAtual = { valor: 7, nome: 'Sensi Xitada Padrão' };
     let pollingInterval = null;
 
     function formatarMoeda(valor) {
@@ -612,7 +616,7 @@
         hash = (hash * 31 + baseStr.charCodeAt(i)) % 100000;
       }
 
-      const boost = valorPlano >= 16.5 ? 14 : valorPlano >= 15 ? 8 : 0;
+      const boost = valorPlano >= 15 ? 14 : valorPlano >= 12 ? 8 : 0;
       const clamp200 = (n) => Math.max(0, Math.min(200, Math.round(n)));
       const dpi = Math.max(360, Math.min(800, 440 + (hash % 240) + boost * 4));
 
