@@ -9,7 +9,7 @@ export default async function handler(req, res) {
   }
 
   const { valor, plano, modelo } = req.body || {};
-  const valoresPermitidos = [10, 15, 16.5];
+  const valoresPermitidos = [7, 12, 15];
   const amount = Number(valor);
 
   if (!valoresPermitidos.includes(amount)) {
